@@ -1,0 +1,1 @@
+{'input_1': [4, 0], 'conv1d': [3, 0], 're_lu': [3, 0], 'conv1d_1': [2, 0], 're_lu_1': [2, 0], 'max_pooling1d': [2, 0], 'flatten': [2, 0], 'dense': [2, 0], 'dropout': [2, 0], 'softmax': [7, 0]}
